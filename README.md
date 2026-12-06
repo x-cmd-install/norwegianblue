@@ -47,12 +47,12 @@ Total: **1,764** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 9 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-06 | 1 | 12 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-06 | 2 | 20 | 0 | 0 | 0 | 26 |
-| last180d | 2026-06-08 | 3 | 35 | 0 | 0 | 0 | 42 |
-| 360d | 2025-12-10 | 5 | 62 | 0 | 0 | 0 | 78 |
-| last720d | 2024-12-15 | 8 | 96 | 0 | 1 | 1 | 192 |
+| 30d | 2026-11-06 | 1 | 9 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 12 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 2 | 20 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 3 | 35 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 5 | 62 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 8 | 96 | 0 | 1 | 1 | 192 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:07:47Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:38Z._
