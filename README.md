@@ -24,6 +24,16 @@ Total: **1,764** lines of code across **19** files in the top 5 languages.
 | Markdown | 0 | 245 | 63 | 2 |
 | Text | 0 | 37 | 4 | 3 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.9 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/hugovk/norwegianblue>
@@ -37,7 +47,7 @@ Total: **1,764** lines of code across **19** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 157 · **Forks**: 9 · **Open issues**: 23 · **Contributors**: 7
+- **Stars**: 158 · **Forks**: 9 · **Open issues**: 23 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **1,764** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 10 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-09 | 1 | 13 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-09 | 2 | 21 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-11 | 3 | 36 | 0 | 0 | 0 | 43 |
-| 360d | 2025-12-13 | 5 | 59 | 0 | 0 | 0 | 72 |
-| last720d | 2024-12-18 | 8 | 97 | 0 | 1 | 1 | 193 |
+| 30d | 2026-11-09 | 1 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-10 | 1 | 13 | 0 | 0 | 0 | 13 |
+| 90d | 2026-09-10 | 2 | 21 | 0 | 0 | 0 | 27 |
+| last180d | 2026-06-12 | 3 | 36 | 0 | 0 | 0 | 43 |
+| 360d | 2025-12-14 | 5 | 59 | 0 | 0 | 0 | 72 |
+| last720d | 2024-12-19 | 8 | 97 | 0 | 1 | 1 | 193 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:52:53Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:13:36Z._
