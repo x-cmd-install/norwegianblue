@@ -24,16 +24,6 @@ x install norwegianblue
 | Markdown | 0 | 245 | 63 | 2 |
 | Text | 0 | 37 | 4 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.9 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/hugovk/norwegianblue>
@@ -57,12 +47,12 @@ x install norwegianblue
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 10 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-10 | 1 | 13 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-10 | 2 | 21 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-12 | 3 | 36 | 0 | 0 | 0 | 43 |
-| 360d | 2025-12-14 | 5 | 59 | 0 | 0 | 0 | 72 |
-| last720d | 2024-12-19 | 8 | 97 | 0 | 1 | 1 | 193 |
+| 30d | 2026-11-10 | 1 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-11 | 1 | 13 | 0 | 0 | 0 | 13 |
+| 90d | 2026-09-11 | 2 | 21 | 0 | 0 | 0 | 27 |
+| last180d | 2026-06-13 | 3 | 36 | 0 | 0 | 0 | 43 |
+| 360d | 2025-12-15 | 5 | 58 | 0 | 0 | 0 | 72 |
+| last720d | 2024-12-20 | 8 | 97 | 0 | 1 | 1 | 193 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ norwegianblue 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:13:36Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:31:07Z._
