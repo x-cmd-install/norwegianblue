@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 5 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-17 | 1 | 13 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-17 | 2 | 21 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-19 | 3 | 36 | 0 | 0 | 0 | 41 |
-| 360d | 2025-12-21 | 5 | 58 | 0 | 0 | 0 | 72 |
-| last720d | 2024-12-26 | 8 | 97 | 0 | 1 | 1 | 191 |
+| 30d | 2026-11-17 | 1 | 5 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-18 | 1 | 13 | 0 | 0 | 0 | 13 |
+| 90d | 2026-09-18 | 2 | 21 | 0 | 0 | 0 | 27 |
+| last180d | 2026-06-20 | 3 | 36 | 0 | 0 | 0 | 41 |
+| 360d | 2025-12-22 | 5 | 58 | 0 | 0 | 0 | 72 |
+| last720d | 2024-12-27 | 8 | 97 | 0 | 1 | 1 | 191 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:38:48Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:33:52Z._
