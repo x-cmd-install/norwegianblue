@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 158 · **Forks**: 9 · **Open issues**: 23 · **Contributors**: 7
+- **Stars**: 159 · **Forks**: 9 · **Open issues**: 23 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 5 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-24 | 1 | 13 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-24 | 2 | 21 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-26 | 3 | 33 | 0 | 0 | 0 | 40 |
-| 360d | 2025-12-28 | 5 | 58 | 0 | 0 | 0 | 71 |
-| last720d | 2025-01-02 | 8 | 97 | 0 | 1 | 1 | 191 |
+| 30d | 2026-11-24 | 1 | 5 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-25 | 1 | 13 | 0 | 0 | 0 | 13 |
+| 90d | 2026-09-25 | 2 | 21 | 0 | 0 | 0 | 27 |
+| last180d | 2026-06-27 | 3 | 33 | 0 | 0 | 0 | 40 |
+| 360d | 2025-12-29 | 5 | 58 | 0 | 0 | 0 | 71 |
+| last720d | 2025-01-03 | 8 | 97 | 0 | 1 | 1 | 191 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:22:27Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:27:33Z._
