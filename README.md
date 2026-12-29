@@ -24,16 +24,6 @@ Total: **1,764** lines of code across **19** files in the top 5 languages.
 | Markdown | 0 | 245 | 63 | 2 |
 | Text | 0 | 37 | 4 | 3 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.9 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/hugovk/norwegianblue>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 4 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-29 | 1 | 13 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-29 | 2 | 19 | 0 | 0 | 0 | 14 |
-| last180d | 2026-07-01 | 2 | 30 | 0 | 0 | 0 | 35 |
-| 360d | 2026-01-02 | 4 | 54 | 0 | 0 | 0 | 64 |
-| last720d | 2025-01-07 | 8 | 96 | 0 | 1 | 1 | 189 |
+| 30d | 2026-11-29 | 0 | 4 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-30 | 1 | 13 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-30 | 1 | 19 | 0 | 0 | 0 | 14 |
+| last180d | 2026-07-02 | 2 | 30 | 0 | 0 | 0 | 35 |
+| 360d | 2026-01-03 | 4 | 54 | 0 | 0 | 0 | 64 |
+| last720d | 2025-01-08 | 8 | 96 | 0 | 1 | 1 | 189 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:02:56Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:49Z._
