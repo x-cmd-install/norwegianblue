@@ -30,7 +30,7 @@ x install norwegianblue
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/9 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -47,22 +47,22 @@ x install norwegianblue
 
 ## 流行度
 
-- **Star**: 159 · **Fork**: 9 · **开放 issue**: 23 · **贡献者**: 7
+- **Star**: 159 · **Fork**: 10 · **开放 issue**: 23 · **贡献者**: 7
 
 ## 累计统计
 
-- **发布数**: 32 · **已合并 PR**: 293 · **开放 PR**: 1 · **已关闭 issue**: 20 · **开放 issue**: 3 · **提交数**: 1298
+- **发布数**: 32 · **已合并 PR**: 293 · **开放 PR**: 2 · **已关闭 issue**: 20 · **开放 issue**: 3 · **提交数**: 1298
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-31 | 1 | 13 | 0 | 0 | 0 | 10 |
-| 90d | 2026-10-01 | 1 | 14 | 0 | 0 | 0 | 14 |
-| last180d | 2026-07-03 | 2 | 30 | 0 | 0 | 0 | 35 |
-| 360d | 2026-01-04 | 4 | 54 | 0 | 0 | 0 | 64 |
-| last720d | 2025-01-09 | 8 | 96 | 0 | 1 | 1 | 189 |
+| 30d | 2026-12-01 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-11-01 | 1 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-10-02 | 1 | 14 | 1 | 0 | 0 | 14 |
+| last180d | 2026-07-04 | 2 | 30 | 1 | 0 | 0 | 35 |
+| 360d | 2026-01-05 | 4 | 53 | 1 | 0 | 0 | 64 |
+| last720d | 2025-01-10 | 8 | 96 | 1 | 1 | 1 | 189 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ norwegianblue 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:56:02Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:56:52Z._

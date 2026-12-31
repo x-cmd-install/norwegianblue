@@ -30,7 +30,7 @@ Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/9 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 159 · **Forks**: 9 · **Open issues**: 23 · **Contributors**: 7
+- **Stars**: 159 · **Forks**: 10 · **Open issues**: 23 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 293 · **Open PRs**: 1 · **Closed issues**: 20 · **Open issues**: 3 · **Commits**: 1298
+- **Releases**: 32 · **Merged PRs**: 293 · **Open PRs**: 2 · **Closed issues**: 20 · **Open issues**: 3 · **Commits**: 1298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-31 | 1 | 13 | 0 | 0 | 0 | 10 |
-| 90d | 2026-10-01 | 1 | 14 | 0 | 0 | 0 | 14 |
-| last180d | 2026-07-03 | 2 | 30 | 0 | 0 | 0 | 35 |
-| 360d | 2026-01-04 | 4 | 54 | 0 | 0 | 0 | 64 |
-| last720d | 2025-01-09 | 8 | 96 | 0 | 1 | 1 | 189 |
+| 30d | 2026-12-01 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-11-01 | 1 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-10-02 | 1 | 14 | 1 | 0 | 0 | 14 |
+| last180d | 2026-07-04 | 2 | 30 | 1 | 0 | 0 | 35 |
+| 360d | 2026-01-05 | 4 | 53 | 1 | 0 | 0 | 64 |
+| last720d | 2025-01-10 | 8 | 96 | 1 | 1 | 1 | 189 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for norwegianblue lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:56:01Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:56:50Z._
